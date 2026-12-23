@@ -1,0 +1,6 @@
+{
+  "name": "LoopCast",
+  "description": "Lightweight vertical video loop and dual-audio streaming studio for TikTok and WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

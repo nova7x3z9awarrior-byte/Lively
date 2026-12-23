@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LoopCast</string>
+
+    <!-- Modes -->
+    <string name="mode_tiktok">TikTok Live</string>
+    <string name="mode_whatsapp">WhatsApp Call</string>
+
+    <!-- Navigation & Actions -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_audio">Audio Mix</string>
+    <string name="action_add_videos">Add Videos</string>
+    <string name="action_add_songs">Add Songs</string>
+    <string name="action_fullscreen">Clean Fullscreen</string>
+    <string name="action_exit_fullscreen">Exit Fullscreen</string>
+    <string name="action_pip">Mini PiP</string>
+    <string name="action_go_live">Go Live (RTMP)</string>
+    <string name="action_stop_live">Stop Stream</string>
+    <string name="action_play_all">Start Loop</string>
+    <string name="action_pause_all">Pause Loop</string>
+
+    <!-- Audio Controls -->
+    <string name="label_video_audio">Video Loop Audio</string>
+    <string name="label_songs_audio">Songs Playlist Audio</string>
+    <string name="label_external_mic">External Microphone</string>
+    <string name="label_mic_off_default">OFF by default</string>
+    <string name="label_mic_monitor">Headphone Monitor</string>
+
+    <!-- TikTok & WhatsApp Guidance -->
+    <string name="tiktok_rtmp_title">TikTok Direct RTMP</string>
+    <string name="tiktok_screen_title">TikTok Screen-Share Live</string>
+    <string name="whatsapp_guide_title">WhatsApp Video Call Streaming</string>
+    <string name="whatsapp_guide_body">Android does not allow any non-root app to replace WhatsApp\'s hardware camera directly. Start your WhatsApp Video Call, tap Share Screen, switch back to LoopCast, and enter Clean Fullscreen to stream your looping videos and songs seamlessly.</string>
+
+    <!-- Permissions & Errors -->
+    <string name="mic_permission_required">Microphone permission is needed only when you turn External Audio ON.</string>
+    <string name="notification_channel_playback">LoopCast Playback &amp; Studio</string>
+    <string name="notification_channel_stream">LoopCast Live RTMP Stream</string>
+</resources>
