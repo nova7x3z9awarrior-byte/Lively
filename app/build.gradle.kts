@@ -8,7 +8,7 @@ plugins {
   alias(libs.plugins.google.services)
 }
 
-val releaseKeystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
+val releaseKeystorePath = System.getenv("KEYSTORE_PATH")?.takeIf { it.isNotBlank() } ?: "${rootDir}/my-upload-key.jks"
 val hasReleaseSigning =
   !System.getenv("STORE_PASSWORD").isNullOrBlank() &&
     !System.getenv("KEY_PASSWORD").isNullOrBlank() &&
