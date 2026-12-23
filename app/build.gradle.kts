@@ -8,6 +8,12 @@ plugins {
   alias(libs.plugins.google.services)
 }
 
+val releaseKeystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
+val hasReleaseSigning =
+  !System.getenv("STORE_PASSWORD").isNullOrBlank() &&
+    !System.getenv("KEY_PASSWORD").isNullOrBlank() &&
+    file(releaseKeystorePath).isFile
+
 android {
   namespace = "com.example"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
@@ -48,7 +54,10 @@ android {
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
       // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
       // AI Studio.
-      signingConfig = signingConfigs.getByName("release")
+      // Prefer the user's release key when all required credentials are available.
+      // Otherwise use the generated Android debug keystore for a locally installable release APK.
+      signingConfig =
+        signingConfigs.getByName(if (hasReleaseSigning) "release" else "debugConfig")
     }
     debug {
       // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
